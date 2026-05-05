@@ -1,0 +1,72 @@
+[
+  {
+    "id": "001",
+    "text": "My order hasn’t arrived yet",
+    "intent": "delivery_issue",
+    "sentiment": "negative",
+    "priority": "high"
+  },
+  {
+    "id": "002",
+    "text": "I want to change my delivery address",
+    "intent": "account_update",
+    "sentiment": "neutral",
+    "priority": "medium"
+  },
+  {
+    "id": "003",
+    "text": "Thank you, the service was great!",
+    "intent": "feedback_positive",
+    "sentiment": "positive",
+    "priority": "low"
+  },
+  {
+    "id": "004",
+    "text": "I was charged twice for my order",
+    "intent": "billing_issue",
+    "sentiment": "negative",
+    "priority": "high"
+  },
+  {
+    "id": "005",
+    "text": "Can I cancel my order?",
+    "intent": "order_cancellation",
+    "sentiment": "neutral",
+    "priority": "medium"
+  },
+  {
+    "id": "006",
+    "text": "The app keeps crashing when I open it",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "priority": "high"
+  },
+  {
+    "id": "007",
+    "text": "How long does delivery usually take?",
+    "intent": "general_inquiry",
+    "sentiment": "neutral",
+    "priority": "low"
+  },
+  {
+    "id": "008",
+    "text": "I received the wrong item",
+    "intent": "order_issue",
+    "sentiment": "negative",
+    "priority": "high"
+  },
+  {
+    "id": "009",
+    "text": "I’d like a refund for my last purchase",
+    "intent": "refund_request",
+    "sentiment": "negative",
+    "priority": "high"
+  },
+  {
+    "id": "010",
+    "text": "Everything worked perfectly, no issues",
+    "intent": "feedback_positive",
+    "sentiment": "positive",
+    "priority": "low"
+  }
+]
